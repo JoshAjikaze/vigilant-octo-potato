@@ -236,15 +236,15 @@ const App = () => {
                   <h3 className="text-xl sm:text-2xl font-bold mb-4 sm:mb-6 text-purple-600">EDUCATION</h3>
                   <div className="space-y-4 sm:space-y-6">
                     <div className="border-l-4 border-purple-600 pl-4 sm:pl-6 pb-4 sm:pb-6 transform transition-all duration-300 hover:translate-x-2">
-                      <div className="text-xs sm:text-sm text-gray-500 mb-2">2015-2019</div>
+                      <div className="text-xs sm:text-sm text-gray-500 mb-2">2023-Present</div>
                       <h4 className="font-bold text-base sm:text-lg">Bachelor of Computer Science</h4>
-                      <p className="text-sm sm:text-base text-gray-600">University of Technology</p>
-                      <p className="text-xs sm:text-sm text-gray-500 mt-2">Focus: Software Engineering & Web Development</p>
+                      <p className="text-sm sm:text-base text-gray-600">University of Ibadan</p>
+                      
                     </div>
                     <div className="border-l-4 border-purple-600 pl-4 sm:pl-6 pb-4 sm:pb-6 transform transition-all duration-300 hover:translate-x-2">
                       <div className="text-xs sm:text-sm text-gray-500 mb-2">2020-2021</div>
                       <h4 className="font-bold text-base sm:text-lg">Full Stack Certification</h4>
-                      <p className="text-sm sm:text-base text-gray-600">Online Bootcamp</p>
+                      <p className="text-sm sm:text-base text-gray-600">FreeCodeCamp</p>
                       <p className="text-xs sm:text-sm text-gray-500 mt-2">Advanced JavaScript, React & Node.js</p>
                     </div>
                   </div>
@@ -255,22 +255,22 @@ const App = () => {
                   <div className="space-y-4 sm:space-y-6">
                     <div className="border-l-4 border-purple-600 pl-4 sm:pl-6 pb-4 sm:pb-6 transform transition-all duration-300 hover:translate-x-2">
                       <div className="text-xs sm:text-sm text-gray-500 mb-2">2022-Present</div>
-                      <h4 className="font-bold text-base sm:text-lg">Senior Full Stack Developer</h4>
-                      <p className="text-sm sm:text-base text-gray-600">Tech Solutions Inc.</p>
-                      <p className="text-xs sm:text-sm text-gray-500 mt-2">Leading development of enterprise applications using Django, React, and AWS</p>
+                      <h4 className="font-bold text-base sm:text-lg">Frontend Developer</h4>
+                      <p className="text-sm sm:text-base text-gray-600">Reliance Infosystems Limited.</p>
+                      <p className="text-xs sm:text-sm text-gray-500 mt-2">Building dynamic UIs with React and modern JavaScript</p>
                     </div>
                     <div className="border-l-4 border-purple-600 pl-4 sm:pl-6 pb-4 sm:pb-6 transform transition-all duration-300 hover:translate-x-2">
-                      <div className="text-xs sm:text-sm text-gray-500 mb-2">2020-2022</div>
+                      <div className="text-xs sm:text-sm text-gray-500 mb-2">2020-2024</div>
                       <h4 className="font-bold text-base sm:text-lg">Full Stack Developer</h4>
-                      <p className="text-sm sm:text-base text-gray-600">StartUp Ventures</p>
+                      <p className="text-sm sm:text-base text-gray-600">SybrStack Technologies</p>
                       <p className="text-xs sm:text-sm text-gray-500 mt-2">Built RESTful APIs with FastAPI and modern frontends with React</p>
                     </div>
-                    <div className="border-l-4 border-purple-600 pl-4 sm:pl-6 pb-4 sm:pb-6 transform transition-all duration-300 hover:translate-x-2">
+                    {/* <div className="border-l-4 border-purple-600 pl-4 sm:pl-6 pb-4 sm:pb-6 transform transition-all duration-300 hover:translate-x-2">
                       <div className="text-xs sm:text-sm text-gray-500 mb-2">2019-2020</div>
                       <h4 className="font-bold text-base sm:text-lg">Junior Developer</h4>
                       <p className="text-sm sm:text-base text-gray-600">Digital Agency</p>
                       <p className="text-xs sm:text-sm text-gray-500 mt-2">Developed web applications using Express.js and JavaScript</p>
-                    </div>
+                    </div> */}
                   </div>
                 </div>
               </div>
@@ -341,7 +341,7 @@ const App = () => {
         return (
           <div className="flex-1 flex items-center justify-center p-4 sm:p-8 lg:p-12 animate-fade-in overflow-y-auto">
             <div className="max-w-2xl w-full">
-              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6 sm:mb-8">CONTACT</h1>
+              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6 sm:mb-8 pt-20">CONTACT</h1>
               <p className="text-sm sm:text-base text-gray-600 mb-6 sm:mb-8">Let's build something amazing together!</p>
               
               <div className="space-y-4 sm:space-y-6">
@@ -360,12 +360,12 @@ const App = () => {
                 <h3 className="text-lg sm:text-xl font-bold mb-4 text-purple-600">Connect With Me</h3>
                 <div className="flex flex-wrap gap-4">
                   <a href="#" className="flex items-center gap-2 text-gray-700 hover:text-purple-600 transition-colors text-sm sm:text-base">
-                    <span>📧</span> email@example.com
+                    <span>📧</span> ajiwojuolorunjoshua@gmail.com
                   </a>
-                  <a href="#" className="flex items-center gap-2 text-gray-700 hover:text-purple-600 transition-colors text-sm sm:text-base">
+                  <a href="www.linkedin.com/in/ajiwojuolorun-joshua" className="flex items-center gap-2 text-gray-700 hover:text-purple-600 transition-colors text-sm sm:text-base">
                     <span>💼</span> LinkedIn
                   </a>
-                  <a href="#" className="flex items-center gap-2 text-gray-700 hover:text-purple-600 transition-colors text-sm sm:text-base">
+                  <a href="https://github.com/joshajikaze" className="flex items-center gap-2 text-gray-700 hover:text-purple-600 transition-colors text-sm sm:text-base">
                     <span>🐙</span> GitHub
                   </a>
                 </div>
